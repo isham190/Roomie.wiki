@@ -2,10 +2,10 @@ Welcome to the Roomie wiki!
 
 Simple room booking application for app challenge.
 
-![Home page](https://user-images.githubusercontent.com/33031041/32700211-b8fb9d8e-c7b9-11e7-9684-ee87da56190e.png){:height="50%" width="50%"}
+![Homescreen](https://user-images.githubusercontent.com/33031041/32700352-9817454e-c7bb-11e7-86fb-207b2bc952aa.png)
 
-![Room details](https://user-images.githubusercontent.com/33031041/32700212-b91765b4-c7b9-11e7-8ca0-622773f73cfc.png){:height="50%" width="50%"}
+![Filters with Tags](https://user-images.githubusercontent.com/33031041/32700354-984b81b0-c7bb-11e7-980a-a13d8ae1b123.png)
 
-![Filter with Tags](https://user-images.githubusercontent.com/33031041/32700213-b9320590-c7b9-11e7-8e46-0816e3997574.png)
+![Room details](https://user-images.githubusercontent.com/33031041/32700353-983110be-c7bb-11e7-98c7-8e26d3da9f3c.png)
 
-![Booking with custom Timebar](https://user-images.githubusercontent.com/33031041/32700214-b94c85e6-c7b9-11e7-8376-04ea18c79609.png)
+![Booking Confirmation](https://user-images.githubusercontent.com/33031041/32700351-97fc8aba-c7bb-11e7-9116-ec2be471d9f1.png)
